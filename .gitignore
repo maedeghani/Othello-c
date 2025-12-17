@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# CLion / IntelliJ
+.idea/
+
+# CMake build folders
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.cmake
+Makefile
+
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Debug / symbols
+*.dSYM
